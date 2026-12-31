@@ -1,0 +1,35 @@
+# PlatformIO build output and local dependency caches
+.pio/
+**/.pio/
+
+# Local IDE metadata
+.vscode/
+**/.vscode/
+
+# Firmware and native build products
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+*.exe
+*.out
+build-v12/
+docs/archive/build-v12/
+
+# Generated browser preview output is reproducible from preview/build.py.
+# Keep the checked-in offline preview and WASM module unless intentionally removed.
+shared/seahawks.svg
+shared/cougars.webp
+crowpanel/src/seahawks.h
+crowpanel/src/cougars.h
+
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS metadata
+.DS_Store
+Thumbs.db
