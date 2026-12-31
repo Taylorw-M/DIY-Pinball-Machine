@@ -22,6 +22,8 @@ The display has an 800 × 480 native resolution and is operated in portrait orie
 
 The wooden enclosure houses the controllers and wiring and provides a mounting surface for the LCD. Arcade buttons are positioned for physical flipper control. The finished cabinet is painted blue, as shown above. The original enclosure plan was approximately 260 × 165 × 124 mm; these were design dimensions, not verified measurements of the finished unit.
 
+See the [playfield previews](images/playfields.jpg) and [gameplay video](media/gameplay.mp4).
+
 ## Power
 
 The Feather and display share a regulated 5 V supply through parallel branches and a common ground. The Feather receives power at its USB power header, while the display receives power through its USB-C port. The modified USB cable is a power-only connection; it does not connect the processors for data communication.

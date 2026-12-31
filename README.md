@@ -8,9 +8,11 @@
 
 A custom-built digital pinball machine powered by two ESP32 microcontrollers, featuring a real-time physics engine, physical arcade controls, and three sports-themed playfields. The project combines embedded firmware, serial communication, collision simulation, graphics optimization and a handmade enclosure.
 
-## Hardware preview
+## Gameplay demo
 
-<p align="center"><img src="docs/images/gameplay-preview.jpg" alt="Pinball display showing the board selection screen" width="360"></p>
+[![Watch the hardware gameplay demonstration](docs/images/gameplay-preview.jpg)](docs/media/gameplay.mp4)
+
+[Watch or download the gameplay video (MP4)](docs/media/gameplay.mp4).
 
 ## Technical highlights
 
@@ -23,6 +25,8 @@ A custom-built digital pinball machine powered by two ESP32 microcontrollers, fe
 - USB serial controls and performance instrumentation for hardware debugging.
 
 ## Game boards
+
+![Seahawks, Mariners and Washington State Cougars playfield previews](docs/images/playfields.jpg)
 
 Three themed playfields feature distinct layouts, targets and scoring mechanics. Two physical buttons operate the flippers and provide menu navigation and ball launching. No touchscreen or speaker is required in the finished cabinet.
 
