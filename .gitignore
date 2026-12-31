@@ -24,6 +24,9 @@ shared/seahawks.svg
 shared/cougars.webp
 crowpanel/src/seahawks.h
 crowpanel/src/cougars.h
+# Logo-bearing supplied media, kept local pending replacement.
+docs/images/playfields.jpg
+docs/media/gameplay.mp4
 
 # Python and test caches
 __pycache__/
